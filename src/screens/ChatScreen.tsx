@@ -67,6 +67,7 @@ const ChatScreen = () => {
     dispatch(addReaction({ messageId, reaction: emoji }));
     setShowEmojiBar(false);
     setSelectedMessageId(null);
+    setEmojiBarPosition({ x:0, y:0 });
   }, [dispatch]);
 
   const handleFeedback = useCallback((

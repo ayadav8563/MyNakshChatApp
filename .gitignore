@@ -77,3 +77,4 @@ yarn-error.log
 
 *.lock
 ios/Podfile.lock
+Podfile.lock
